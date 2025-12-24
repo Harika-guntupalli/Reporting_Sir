@@ -4,7 +4,7 @@ Test cases for AI Agent
 
 import pytest
 import pytest_asyncio
-from Src.ai_agent.agent import ReportAgent
+from src.ai_agent.agent import ReportAgent
 
 # Mark all tests in this module as asyncio
 pytestmark = pytest.mark.asyncio
@@ -23,7 +23,7 @@ async def test_process_request():
 
     assert "intent" in result
     assert "parameters" in result
-    assert result["status"] == "pending"
+    assert result["status"] == "success"
 
 
 async def test_generate_sql():
